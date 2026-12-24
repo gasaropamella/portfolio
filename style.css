@@ -1,0 +1,72 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: blanchedalmond;
+    margin-bottom: 100px;
+    
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #251616;
+    padding: 15px 40px;
+
+}
+
+.logo {
+    color: white;
+    font-size: 25px;
+}
+
+.navlinks {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.navlinks a {
+    color: white;
+    font-size: 17px;
+}
+
+.navlinks a:hover {
+    color: orange;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    background-color: white;
+    padding: 8px 12px;
+    border-radius: 20px;
+}
+
+.search-box input {
+    border: none;
+    outline: none;
+    width: 120px;
+}
+
+.search-box i {
+    color: #222;
+    cursor: pointer;
+}
+.button {
+    width: 150px;
+    height: 50px;
+    font-size: 18px;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: rgb(230, 233, 231);
+    color: rgb(8, 8, 8);
+    border: none;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+.button:hover {
+    background-color: #251616;
+    color: orange;
+    transform: scale(1.1);
+}
